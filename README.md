@@ -1,5 +1,5 @@
 # rst0070 -- Wonbin Kim
-Software Engineer working across the AI/ML stack - from fine-tuning to production LLM features end-to-end.  
+AI Engineer - from fine-tuning to production LLM features end-to-end.  
   
 ## Interests & Key Skills
 - AI/ML systems -- LLM fine-tuning, agent orchestration, knowledge graph/RAG, evaluation, speaker recognition, RL
